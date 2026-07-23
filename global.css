@@ -1,0 +1,97 @@
+/* global.css
+ * ───────────────────────────────────────────────────────────────────────────
+ * NativeWind v4 global stylesheet.
+ *
+ * This file is the entry point for the Tailwind CSS build pipeline.
+ * Metro processes it at bundle time and makes the output available
+ * to all components via the `className` prop.
+ *
+ * STRUCTURE:
+ *   1. Tailwind base directives
+ *   2. Light theme CSS variables (default)
+ *   3. Dark theme CSS variables (applied by .dark class on root)
+ *
+ * HOW TO CUSTOMIZE:
+ *   - Change the HSL values below to rebrand the entire app in seconds.
+ *   - Add new --color-* variables and reference them in tailwind.config.js.
+ * ─────────────────────────────────────────────────────────────────────────── */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── LIGHT THEME (default) ─────────────────────────────────────────────── */
+:root {
+  /* Background layers */
+  --color-background:  #FAFAFA;
+  --color-surface:     #FFFFFF;
+  --color-overlay:     rgba(0, 0, 0, 0.05);
+
+  /* Text hierarchy */
+  --color-foreground:        #09090B;
+  --color-foreground-muted:  #52525B;
+  --color-foreground-subtle: #A1A1AA;
+
+  /* Brand: Primary — Violet */
+  --color-primary:            #7C3AED;
+  --color-primary-foreground: #FFFFFF;
+  --color-primary-muted:      #EDE9FE;
+
+  /* Secondary — Indigo */
+  --color-secondary:            #6366F1;
+  --color-secondary-foreground: #FFFFFF;
+
+  /* Accent — Fuchsia */
+  --color-accent:            #D946EF;
+  --color-accent-foreground: #FFFFFF;
+
+  /* Semantic states */
+  --color-destructive:            #EF4444;
+  --color-destructive-foreground: #FFFFFF;
+  --color-success:                #22C55E;
+  --color-success-foreground:     #FFFFFF;
+  --color-warning:                #F59E0B;
+  --color-warning-foreground:     #FFFFFF;
+
+  /* Borders */
+  --color-border: #E4E4E7;
+  --color-ring:   #7C3AED;
+}
+
+/* ── DARK THEME (applied when <root> has class="dark") ─────────────────── */
+.dark {
+  /* Background layers */
+  --color-background:  #09090B;
+  --color-surface:     #18181B;
+  --color-overlay:     rgba(255, 255, 255, 0.05);
+
+  /* Text hierarchy */
+  --color-foreground:        #FAFAFA;
+  --color-foreground-muted:  #A1A1AA;
+  --color-foreground-subtle: #52525B;
+
+  /* Brand: Primary — Violet (slightly lighter for dark bg) */
+  --color-primary:            #8B5CF6;
+  --color-primary-foreground: #FFFFFF;
+  --color-primary-muted:      #2E1065;
+
+  /* Secondary */
+  --color-secondary:            #818CF8;
+  --color-secondary-foreground: #FFFFFF;
+
+  /* Accent */
+  --color-accent:            #E879F9;
+  --color-accent-foreground: #FFFFFF;
+
+  /* Semantic states */
+  --color-destructive:            #F87171;
+  --color-destructive-foreground: #FFFFFF;
+  --color-success:                #4ADE80;
+  --color-success-foreground:     #052E16;
+  --color-warning:                #FCD34D;
+  --color-warning-foreground:     #451A03;
+
+  /* Borders */
+  --color-border: #27272A;
+  --color-ring:   #8B5CF6;
+}
